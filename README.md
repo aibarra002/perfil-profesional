@@ -1,16 +1,21 @@
-# Portafolio de Carolina Ibarra
+# Portafolio Personal — Carolina Ibarra
 
-## Cómo usarlo
-1. Abre esta carpeta en Visual Studio Code.
-2. Abre `index.html` en tu navegador.
-3. Para poner tu fotografía, guarda tu foto en la carpeta `assets` con el nombre `foto-carolina.jpg`. La página la mostrará automáticamente en el espacio de perfil.
-4. Si todavía no agregas tu foto, aparecerá una ilustración provisional.
-5. Edita `index.html` para actualizar tu descripción, habilidades y enlaces.
+**Autora:** Carolina Ibarra  
+**Clan:** Ubuntu  
+**Cohorte:** 8  
+**Repositorio:** `perfil-profesional`
 
-## Archivos
-- `index.html`: estructura y contenido.
-- `styles.css`: diseño adaptable y colores.
-- `script.js`: menú móvil y año automático.
-- `assets/`: fotografía de perfil y recursos visuales.
+## Descripción
+Portafolio web personal desarrollado en HTML, CSS y JavaScript donde presento mi perfil como desarrolladora de software en formación, mis habilidades y los proyectos construidos durante mi ruta de aprendizaje en Riwi.
 
-El proyecto está hecho con HTML, CSS y JavaScript sin frameworks.
+## Estructura del Proyecto
+```text
+perfil-profesional/
+├── assets/
+│   └── Carolina-Photo.jpeg
+├── js/
+│   └── main.js
+├── index.html
+├── styles.css
+├── script.jsssss
+└── README.md
